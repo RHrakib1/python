@@ -15,4 +15,4 @@ elif op == '**':
 elif op == '%':
     print(a%b)
 else:
-    print("Invalid NUmber")
+    print("Invalid Oparations")
